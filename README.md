@@ -77,3 +77,19 @@ python -m pytest -v
 - Incremental data loading
 - Advanced PySpark transformations
 - Data orchestration
+
+## Architecture Diagram
+
+```mermaid
+flowchart TD
+    A[Employee CSV] --> B[Python Data Extraction]
+    C[JSONPlaceholder REST API] --> B
+    B --> D[Raw Data Storage]
+    D --> E[Pandas Data Cleaning]
+    E --> F[Processed Employee Data]
+    F --> G[Data Quality Validation]
+    G --> H[MySQL Database]
+    H --> I[SQL Analytics]
+
+    J[Pytest] --> G
+    K[PySpark Practice Scripts]
